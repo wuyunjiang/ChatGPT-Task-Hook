@@ -1,8 +1,14 @@
 # ChatGPT 任务钩子服务
 
 本地自用的“接口触发版已安排任务”。页面风格参考 ChatGPT/Codex 的已安排任务面板，但任务不会按固定时间运行，而是由 HTTP 接口触发。
+UI 与 ChatGPT 一致，运行在 ChatGPT 右侧浏览器，随着ChatGPT一起启动
 
-## 启动
+<img width="1093" height="1064" alt="image" src="https://github.com/user-attachments/assets/d2a0f806-8c83-46b5-b595-f66a3d7e9df6" />
+
+## 快捷启动
+git clone后，直接让ChatGPT启动项目
+
+## 手动启动
 
 ```bash
 npm install
