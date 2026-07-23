@@ -1,0 +1,6 @@
+node_modules/
+dist/
+data/*.json
+data/run-output/
+.DS_Store
+*.log
